@@ -1,0 +1,52 @@
+
+===== 2023: 963,107 SE London test ids loaded from mot_se_london_cars_2023.csv
+header (test_item.csv, separator '|'): ['test_id', 'rfr_id', 'rfr_type_code', 'location_id', 'dangerous_mark']
+  sample line: 703671925|30305|A|7|
+  sample line: 703671925|30823|M|243|
+  sample line: 618374953|31194|A|27|
+  sample line: 618374953|31194|A|25|
+  sample line: 618374953|31186|A|25|
+test_item.csv: rows 89,302,632 | kept 1,607,280
+2023 total rows 89,302,632 | kept 1,607,280 | wrong field count 0 | SE tests with >=1 item 527,976 of 963,107 | saved mot_se_london_items_2023.csv
+
+===== 2024: 965,390 SE London test ids loaded from mot_se_london_cars_2024.csv
+header (dft_test_item_extract_202401.csv, separator ','): ['test_id', 'rfr_id', 'rfr_type_code', 'mot_test_rfr_location_type_id', 'dangerous_mark', 'completed_date']
+  sample line: 1696911325,31322,A,7,,2024-01-01T10:59:12.000Z
+  sample line: 868674723,30844,F,3,,2024-01-01T13:29:29.000Z
+  sample line: 224468591,31940,A,7,,2024-01-01T13:38:44.000Z
+  sample line: 1878801861,31940,A,1,,2024-01-01T14:05:53.000Z
+  sample line: 300807879,31226,A,9,,2024-01-01T14:23:21.000Z
+dft_test_item_extract_202401.csv: rows 8,413,394 | kept 150,924
+dft_test_item_extract_202402.csv: rows 7,752,425 | kept 137,605
+dft_test_item_extract_202403.csv: rows 8,375,889 | kept 149,719
+dft_test_item_extract_202404.csv: rows 6,674,860 | kept 119,058
+dft_test_item_extract_202405.csv: rows 6,406,636 | kept 113,798
+dft_test_item_extract_202406.csv: rows 6,741,432 | kept 120,710
+dft_test_item_extract_202407.csv: rows 7,678,958 | kept 138,422
+dft_test_item_extract_202408.csv: rows 7,483,978 | kept 134,500
+dft_test_item_extract_202409.csv: rows 8,386,879 | kept 148,777
+dft_test_item_extract_202410.csv: rows 9,543,770 | kept 170,011
+dft_test_item_extract_202411.csv: rows 8,438,949 | kept 156,177
+dft_test_item_extract_202412.csv: rows 5,930,254 | kept 116,215
+2024 total rows 91,827,424 | kept 1,655,916 | wrong field count 0 | SE tests with >=1 item 536,830 of 965,390 | saved mot_se_london_items_2024.csv
+
+===== 2025: 965,309 SE London test ids loaded from mot_se_london_cars_2025.csv
+header (dft_test_item_extract_202501.csv, separator ','): ['test_id', 'rfr_id', 'rfr_type_code', 'mot_test_rfr_location_type_id', 'dangerous_mark', 'completed_date']
+  sample line: 1618231203,31322,A,25,,2025-01-01T09:59:16.000Z
+  sample line: 1434200733,30329,A,9,,2025-01-01T11:30:54.000Z
+  sample line: 1050364359,30329,A,7,,2025-01-01T11:55:24.000Z
+  sample line: 491455199,30252,M,1,,2025-01-01T12:13:41.000Z
+  sample line: 1591358151,31292,F,39,,2025-01-01T12:54:07.000Z
+dft_test_item_extract_202501.csv: rows 8,184,273 | kept 150,970
+dft_test_item_extract_202502.csv: rows 7,595,573 | kept 136,686
+dft_test_item_extract_202503.csv: rows 8,927,819 | kept 160,959
+dft_test_item_extract_202504.csv: rows 6,933,854 | kept 123,299
+dft_test_item_extract_202505.csv: rows 6,683,305 | kept 123,344
+dft_test_item_extract_202506.csv: rows 7,079,281 | kept 128,355
+dft_test_item_extract_202507.csv: rows 7,785,473 | kept 143,013
+dft_test_item_extract_202508.csv: rows 7,220,927 | kept 135,204
+dft_test_item_extract_202509.csv: rows 8,769,728 | kept 162,119
+dft_test_item_extract_202510.csv: rows 9,382,478 | kept 171,931
+dft_test_item_extract_202511.csv: rows 7,826,917 | kept 148,398
+dft_test_item_extract_202512.csv: rows 6,083,826 | kept 122,939
+2025 total rows 92,473,454 | kept 1,707,217 | wrong field count 0 | SE tests with >=1 item 542,190 of 965,309 | saved mot_se_london_items_2025.csv

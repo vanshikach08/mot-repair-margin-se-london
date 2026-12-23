@@ -1,0 +1,29 @@
+Pattern: dft_test_result_extracts_2025\dft_test_result_extract_2025* -> mot_se_london_cars_2025.csv
+dft_test_result_extract_202501.csv: separator ',' | rows 3,738,204 | kept 84,874 | repaired 0 | rejected 0
+dft_test_result_extract_202502.csv: separator ',' | rows 3,490,823 | kept 77,987 | repaired 0 | rejected 0
+dft_test_result_extract_202503.csv: separator ',' | rows 4,199,270 | kept 94,183 | repaired 0 | rejected 0
+dft_test_result_extract_202504.csv: separator ',' | rows 3,221,462 | kept 69,901 | repaired 0 | rejected 0
+dft_test_result_extract_202505.csv: separator ',' | rows 3,225,301 | kept 72,309 | repaired 0 | rejected 0
+dft_test_result_extract_202506.csv: separator ',' | rows 3,419,578 | kept 75,580 | repaired 0 | rejected 0
+dft_test_result_extract_202507.csv: separator ',' | rows 3,619,316 | kept 80,687 | repaired 0 | rejected 0
+dft_test_result_extract_202508.csv: separator ',' | rows 3,357,450 | kept 74,906 | repaired 0 | rejected 0
+dft_test_result_extract_202509.csv: separator ',' | rows 4,115,887 | kept 93,185 | repaired 0 | rejected 0
+dft_test_result_extract_202510.csv: separator ',' | rows 4,125,471 | kept 93,909 | repaired 0 | rejected 0
+dft_test_result_extract_202511.csv: separator ',' | rows 3,465,638 | kept 81,215 | repaired 0 | rejected 0
+dft_test_result_extract_202512.csv: separator ',' | rows 2,749,666 | kept 66,573 | repaired 0 | rejected 0
+
+Total rows read: 42,728,066 | kept: 965,309 | repaired: 0 | rejected: 0
+Saved to mot_se_london_cars_2025.csv | rejected rows: mot_se_london_cars_2025_rejects.txt | repaired rows: mot_se_london_cars_2025_repaired.txt
+Test dates: 2025-01-01 to 2025-12-30
+Duplicate test_id: 0
+Result mix:
+ test_result
+P      0.799
+F      0.131
+PRS    0.070
+Tests per postcode area:
+ postcode_area
+SE    295735
+DA    276462
+CR    255863
+BR    137249

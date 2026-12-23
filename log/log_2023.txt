@@ -1,0 +1,18 @@
+Pattern: dft_test_result_extracts_2023\dft_test_result_extract_2023* -> mot_se_london_cars_2023.csv
+dft_test_result_extract_202301.csv: separator '|' | rows 42,216,721 | kept 963,107 | repaired 0 | rejected 0
+
+Total rows read: 42,216,721 | kept: 963,107 | repaired: 0 | rejected: 0
+Saved to mot_se_london_cars_2023.csv | rejected rows: mot_se_london_cars_2023_rejects.txt | repaired rows: mot_se_london_cars_2023_repaired.txt
+Test dates: 2023-01-02 to 2023-12-31
+Duplicate test_id: 0
+Result mix:
+ test_result
+P      0.791
+F      0.134
+PRS    0.075
+Tests per postcode area:
+ postcode_area
+SE    292677
+DA    280781
+CR    255193
+BR    134456
