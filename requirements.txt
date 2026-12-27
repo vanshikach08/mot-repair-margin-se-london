@@ -1,0 +1,13 @@
+# versions used for the final run (Python 3.10)
+pandas==2.2.2
+numpy==2.0.1
+xgboost==2.1.1
+shap==0.49.1
+statsmodels==0.14.2
+scikit-learn
+scipy
+matplotlib
+seaborn
+openpyxl
+jinja2
+ipykernel
